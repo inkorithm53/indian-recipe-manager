@@ -131,4 +131,9 @@ If this project is useful, you can star the repository or [support its developme
 
 ## License
 
-A distribution license has not yet been selected. Public availability of source code is not itself an open-source license grant. This section will be updated when the developer confirms the license.
+Simple Billing is licensed under the GNU General
+Public License v2.0 or later (GPL-2.0-or-later).
+
+Copyright (c) 2026 Sourabh Singh.
+
+See the [LICENSE](LICENSE) file for details.
