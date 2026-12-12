@@ -4,7 +4,7 @@
 
 ![Version](https://img.shields.io/badge/version-1.0.0-blue) ![WordPress](https://img.shields.io/badge/WordPress-6.0%2B-21759b) ![PHP](https://img.shields.io/badge/PHP-7.4%2B-777bb4)
 
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/iamskyuvraj)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/inkorithm53)
 
 Developed by **[Sourabh Singh](https://github.com/inkorithm53)**.
 
@@ -127,7 +127,7 @@ Recipes are stored using the WordPress custom post type `irm_recipe`, post metad
 
 Report bugs or propose improvements through GitHub Issues. Include the WordPress and PHP versions and steps to reproduce the issue. Avoid sharing private information.
 
-If this project is useful, you can star the repository or [support its development on Buy Me a Coffee](https://buymeacoffee.com/iamskyuvraj).
+If this project is useful, you can star the repository or [support its development on Buy Me a Coffee](https://buymeacoffee.com/inkorithm53).
 
 ## License
 
